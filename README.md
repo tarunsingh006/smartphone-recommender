@@ -1,0 +1,34 @@
+# Smartphone Recommendation System
+
+## Setup
+```bash
+pip install -r requirements.txt
+```
+
+## Add Your Datasets
+- Drop customer dataset → `data/raw/customers.csv`
+- Drop phone dataset    → `data/raw/phones.csv`
+
+### Required Columns
+**customers.csv**: `Income, Age, Last_Phone_Price, Purchase_Frequency, Upgrade_Cycle, Segment`
+**phones.csv**:    `Phone_Name, Price, RAM, Storage, Battery, Camera, Brand, Segment`
+
+### Segment values must be exactly:
+`High-End` | `Mid-Range` | `Budget` | `No Recommendation`
+
+## Train the Model (VS Code Jupyter)
+Run notebooks in order:
+1. `notebooks/01_exploration.ipynb`
+2. `notebooks/02_preprocessing.ipynb`
+3. `notebooks/03_training.ipynb`
+
+## Run FastAPI
+```bash
+uvicorn api.main:app --reload
+```
+API docs → http://127.0.0.1:8000/docs
+
+## Run Streamlit UI
+```bash
+streamlit run ui/streamlit_app.py
+```

@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+scikit-learn
+streamlit
+plotly
+pandas
+numpy
+pydantic
+openpyxl
+joblib
+notebook
+ipykernel
+matplotlib
+seaborn
+requests
