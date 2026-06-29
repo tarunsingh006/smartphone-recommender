@@ -9,6 +9,13 @@ pip install -r requirements.txt
 - Drop customer dataset → `data/raw/customers.csv`
 - Drop phone dataset    → `data/raw/phones.csv`
 
+> **Don't have the data?** A script is included to generate sample datasets with all the required columns.
+> ```bash
+> python data/generate_data.py
+> ```
+> This will create both `customers.csv`  in `data/raw/` so you can run the model right away.
+> Also for smartphone dataset you can find any public website like kaggle and manymore for best result use the recent smartphone dataset.
+
 ### Required Columns
 **customers.csv**: `Income, Age, Last_Phone_Price, Purchase_Frequency, Upgrade_Cycle, Segment`
 **phones.csv**:    `Phone_Name, Price, RAM, Storage, Battery, Camera, Brand, Segment`
